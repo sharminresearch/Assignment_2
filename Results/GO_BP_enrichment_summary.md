@@ -3,9 +3,11 @@
 GO BP enrichment was performed with `clusterProfiler::enrichGO` (org.Hs.eg.db, BH-adjusted
 p/q < 0.05) for the MCODE Module 1 (19 genes) and Module 2 (7 genes) gene sets, followed by
 `simplify()` (cutoff = 0.7) to remove redundant terms. Full results: `GO_BP_Module1.csv`,
-`GO_BP_Module2.csv`. Visualizations: `Figures/Module1_GO_Barplot.pdf`, `Figures/Module1_GO_Dotplot.pdf`.
+`GO_BP_Module2.csv`.
 
 ## Module 1 (cell-cycle / mitosis module)
+
+Visualizations: `Figures/Module1_GO_Barplot.pdf`, `Figures/Module1_GO_Dotplot.pdf`.
 
 Top enriched terms (by adjusted p-value) include **nuclear chromosome segregation**
 (13/19 genes, p.adj = 9.2e-17), **sister chromatid segregation**, **mitotic sister chromatid
@@ -20,6 +22,8 @@ module's biological annotation as a cell-cycle/mitotic progression cluster and r
 proliferative phenotype of cervical carcinoma.
 
 ## Module 2 (DNA replication module)
+
+Visualizations: `Figures/Module2_GO_Barplot.pdf`, `Figures/Module2_GO_Dotplot.pdf`.
 
 Top enriched terms include **regulation of DNA-templated DNA replication** (6/7 genes,
 p.adj = 1.2e-13), **DNA-templated DNA replication** (7/7 genes), **DNA replication** (7/7 genes),
