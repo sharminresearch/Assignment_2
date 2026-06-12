@@ -22,6 +22,8 @@ Military Institute of Science and Technology
 - [x] Component 2, Task 4 — cytoHubba ranking overlap and consensus target panel identified
   (9-gene core panel: CCNB1, CDK1, CENPF, DLGAP5, KIF20A, KIF4A, MELK, PRC1, TOP2A)
 - [ ] Component 2, Task 1 — Cytoscape layout justification + node table export
-- [ ] Component 2, Task 3 — GO BP enrichment (Module 1 & 2) via clusterProfiler
+- [x] Component 2, Task 3 — GO BP enrichment (Module 1 & 2) via clusterProfiler (dominant
+  processes identified: mitotic chromosome segregation for Module 1, DNA replication
+  initiation/licensing for Module 2)
 - [ ] Component 2, Task 5 — full network visualization (Figure 4)
 - [ ] Component 3 — written report questions
