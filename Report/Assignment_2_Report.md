@@ -124,7 +124,7 @@ topological–functional concordance.
 | DLGAP5 | Tbio | Other |
 | KIF4A | Tbio | Other |
 
-**Figure 3** — `Figures/Venn_consensus_panel.pdf` — five-set Venn diagram (Degree, MCC, MNC,
+**Figure 3** — `Figures/venn_diagram.jpg` — five-set Venn diagram (Degree, MCC, MNC,
 Bottleneck, Eccentricity) generated from `Results/venn_result_cytoHubba_top12.txt`, showing the
 9-gene consensus core (all five methods) and the two 3-gene partial overlaps
 (NUSAP1/CDC20/NEK2 — Degree/Eccentricity/MCC/MNC; CDKN3/ZWINT/FOXM1 — Bottleneck only).

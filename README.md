@@ -25,7 +25,7 @@ Military Institute of Science and Technology
   `Results/GO_BP_Module1.csv`, `Results/GO_BP_Module2.csv`; plots in `Figures/`)
 - [x] Component 2, Task 4 — cytoHubba ranking overlap and consensus target panel identified
   (9-gene core panel: CCNB1, CDK1, CENPF, DLGAP5, KIF20A, KIF4A, MELK, PRC1, TOP2A); Venn
-  diagram (`Figures/Venn_consensus_panel.pdf`, Figure 3) generated from
+  diagram (`Figures/venn_diagram.jpg`, Figure 3) generated from
   `Results/venn_result_cytoHubba_top12.txt`
 - [x] Component 2, Task 5 — full network visualization (`Figures/Figure4_full_network.pdf`,
   Figure 4; nodes colored by MCODE module membership, consensus targets labeled)
