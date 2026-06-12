@@ -131,9 +131,13 @@ Bottleneck, Eccentricity) generated from `Results/venn_result_cytoHubba_top12.tx
 
 ### Task 5 — Visualization of the Complete Network (Figure 4)
 
-*Status: pending.* A publication-ready PDF (nodes colored by MCODE module membership, unmoduled
-nodes shown separately, only the 9 consensus targets labeled) still needs to be exported from
-Cytoscape and added to `Figures/` as `Figure4_full_network.pdf`.
+**Figure 4** — `Figures/Figure4_full_network.pdf` — publication-ready export of the complete
+181-node STRING network from Cytoscape. Nodes are colored according to MCODE module
+membership (Module 1 — mitotic cell-cycle module; Module 2 — DNA replication module;
+Module 3 — epidermal cornification module), with nodes not belonging to any detected module
+displayed separately/unclustered. Only the nine consensus target proteins (CCNB1, CDK1,
+CENPF, DLGAP5, KIF20A, KIF4A, MELK, PRC1, TOP2A) are labeled, with node size and label scaling
+adjusted for readability at publication resolution.
 
 ---
 

@@ -27,6 +27,6 @@ Military Institute of Science and Technology
   (9-gene core panel: CCNB1, CDK1, CENPF, DLGAP5, KIF20A, KIF4A, MELK, PRC1, TOP2A); Venn
   diagram (`Figures/Venn_consensus_panel.pdf`, Figure 3) generated from
   `Results/venn_result_cytoHubba_top12.txt`
-- [ ] Component 2, Task 5 — full network visualization (Figure 4; nodes colored by MCODE
-  module, consensus targets labeled) — still to be exported from Cytoscape
+- [x] Component 2, Task 5 — full network visualization (`Figures/Figure4_full_network.pdf`,
+  Figure 4; nodes colored by MCODE module membership, consensus targets labeled)
 - [x] Component 3 — written report questions (`Report/Assignment_2_Report.md`)
