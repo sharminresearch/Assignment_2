@@ -24,9 +24,9 @@ Military Institute of Science and Technology
 - [x] Component 2, Task 3 — GO BP enrichment (Module 1 & 2) via clusterProfiler (results in
   `Results/GO_BP_Module1.csv`, `Results/GO_BP_Module2.csv`; plots in `Figures/`)
 - [x] Component 2, Task 4 — cytoHubba ranking overlap and consensus target panel identified
-  (9-gene core panel: CCNB1, CDK1, CENPF, DLGAP5, KIF20A, KIF4A, MELK, PRC1, TOP2A)
+  (9-gene core panel: CCNB1, CDK1, CENPF, DLGAP5, KIF20A, KIF4A, MELK, PRC1, TOP2A); Venn
+  diagram (`Figures/Venn_consensus_panel.pdf`, Figure 3) generated from
+  `Results/venn_result_cytoHubba_top12.txt`
 - [ ] Component 2, Task 5 — full network visualization (Figure 4; nodes colored by MCODE
   module, consensus targets labeled) — still to be exported from Cytoscape
-- [ ] Component 2, Task 4 — Venn diagram figure (`Figure 3`) — generate from
-  `Results/venn_result_cytoHubba_top12.txt` at the InteractiVenn/Venn tool and upload as PDF
 - [x] Component 3 — written report questions (`Report/Assignment_2_Report.md`)
